@@ -1,0 +1,20 @@
+{
+  "Interactions": [
+    {
+      "Type": "Chaining",
+      "ChainId": "Slashes",
+      "ChainingAllowance": 15,
+      "Next": [
+        "STM_Slam",
+        "Golem_Crystal_Earth_Spin",
+        "STM_Slam",
+        "Golem_Crystal_Earth_Spin_Heavy"
+      ]
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

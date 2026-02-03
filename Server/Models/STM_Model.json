@@ -1,0 +1,102 @@
+{
+  "Parent": "Player",
+  "Model": "NPC/Automaton/Models/STM.blockymodel",
+  "Texture": "NPC/Automaton/Models/texture.png",
+  "EyeHeight": 2,
+  "CrouchOffset": -0.35,
+  "HitBox": {
+    "Max": {
+      "X": 0.85,
+      "Y": 2.8,
+      "Z": 0.85
+    },
+    "Min": {
+      "X": -0.85,
+      "Y": 0,
+      "Z": -0.85
+    }
+  },
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Automaton/Animations/Idle.blockyanim",
+          "Speed": 0.5
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Automaton/Animations/Walk.blockyanim",
+          "BlendingDuration": 0.2,
+          "Speed": 1
+        }
+      ]
+    },
+    "WalkBackward": {
+      "Animations": [
+        {
+          "Animation": "NPC/Automaton/Animations/Walk.blockyanim"
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Automaton/Animations/Run.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "Sleep": {
+      "Animations": [
+        {
+          "Animation": "NPC/Automaton/Animations/Sleep.blockyanim"
+        }
+      ]
+    },
+    "Wake": {
+      "Animations": [
+        {
+          "Animation": "NPC/Automaton/Animations/Wake.blockyanim",
+          "Looping": false,
+          "SoundEventId": "SFX_Golem_Earth_Wake"
+        }
+      ]
+    },
+    "Death": {
+      "Animations": [
+        {
+          "Animation": "NPC/Automaton/Animations/Death.blockyanim",
+          "Looping": false,
+          "SoundEventId": "SFX_Golem_Earth_Death",
+          "Speed": 0.67
+        }
+      ]
+    }
+  },
+  "Icon": "Icons/ModelsGenerated/STM_Model.png",
+  "IconProperties": {
+    "Scale": 0.1,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      -9,
+      -137
+    ]
+  },
+  "DefaultAttachments": [
+    {}
+  ],
+  "Particles": [
+    {
+      "SystemId": "Smoke_Black",
+      "TargetNodeName": "Pipes",
+      "TargetEntityPart": "Self"
+    }
+  ]
+}

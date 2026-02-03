@@ -1,0 +1,12 @@
+{
+  "Environments": [
+    "Env_Zone4_Dungeons",
+    "Env_Zone4_Crucible"
+  ],
+  "NPCs": [
+    {
+      "Weight": 10,
+      "Id": "STM_Role"
+    }
+  ]
+}
